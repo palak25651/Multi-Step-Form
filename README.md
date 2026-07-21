@@ -96,45 +96,7 @@ Benefits:
 
 ---
 
-## ▶️ Getting Started
 
-### Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/Multi-Step-Form.git
-```
-
-### Navigate into the project
-
-```bash
-cd Multi-Step-Form
-```
-
-### Install dependencies
-
-```bash
-npm install
-```
-
-### Run the development server
-
-```bash
-npm run dev
-```
-
-Open the URL displayed in your terminal (usually http://localhost:5173).
-
----
-
-## 📸 Screenshots
-
-You can add screenshots of:
-- Step 1
-- Step 2
-- Review Page
-- Success Page
-
----
 
 ## 🔮 Future Improvements
 
